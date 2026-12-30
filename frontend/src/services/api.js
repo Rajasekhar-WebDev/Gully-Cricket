@@ -13,7 +13,7 @@ const API_BASE_URL = getApiBaseUrl();
 
 const api = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 15000, // 15s timeout to prevent hanging indefinite requests
+  timeout: 90000, // 90s timeout to prevent hanging indefinite requests
   headers: {
     'Content-Type': 'application/json',
   },
